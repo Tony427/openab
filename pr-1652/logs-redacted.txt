@@ -1,0 +1,30 @@
+==> daemon-run1.log <==
+2026-12-14T07:25:16.269868Z  INFO oab_client::gateway: connecting to Discord Gateway url=wss://gateway.discord.gg/?v=10&encoding=json resuming=false
+2026-12-14T07:25:17.047854Z  INFO oab_client::gateway: gateway READY session_id=<redacted>
+2026-12-14T07:55:03.490834Z  INFO oab_client::gateway: appended mention to inbox offset=1 message_id=<msg-1>
+
+==> forward-run1.log <==
+2026-12-14T07:53:37.872628Z  INFO oab_client::forward: forwarding inbox events target=https://<webhook-host> state_dir=~/.local/state/oab-client-grok/state
+2026-12-14T07:53:37.872703Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T07:54:07.874097Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T07:54:37.875929Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T07:55:04.576716Z  INFO oab_client::forward: http 200: delivered offset=1 attempt=1 target=https://<webhook-host>
+2026-12-14T07:55:04.579915Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T07:55:34.580510Z DEBUG oab_client::forward: inbox drained; idle
+
+==> daemon-run2.log <==
+2026-12-14T08:31:56.249341Z  INFO oab_client::gateway: connecting to Discord Gateway url=wss://gateway.discord.gg/?v=10&encoding=json resuming=false
+2026-12-14T08:32:00.075734Z  INFO oab_client::gateway: gateway READY session_id=<redacted>
+2026-12-14T08:44:00.016477Z  INFO oab_client::gateway: appended mention to inbox offset=2 message_id=<msg-2>
+2026-12-14T08:44:00.010968Z  INFO oab_client::gateway: appended mention to inbox offset=2 message_id=<msg-2>
+
+==> forward-run2.log <==
+2026-12-14T08:42:34.757861Z  INFO oab_client::forward: forwarding inbox events target=https://<webhook-host> state_dir=~/.local/state/oab-client-grok/state
+2026-12-14T08:42:34.758170Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T08:43:04.760022Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T08:43:34.761443Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T08:44:01.092510Z  INFO oab_client::forward: http 200: delivered offset=2 attempt=1 target=https://<webhook-host>
+2026-12-14T08:44:01.094871Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T08:44:01.095117Z DEBUG oab_client::forward: inbox drained; idle
+2026-12-14T08:44:31.096175Z DEBUG oab_client::forward: inbox drained; idle
+
